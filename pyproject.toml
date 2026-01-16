@@ -8,6 +8,8 @@ dependencies = [
     "ipykernel>=7.1.0",
     "mlflow>=3.8.1",
     "pandas>=2.3.3",
+    "pip>=25.3",
     "pykernel>=0.1.6",
+    "streamlit>=1.53.0",
     "tensorflow>=2.20.0",
 ]
