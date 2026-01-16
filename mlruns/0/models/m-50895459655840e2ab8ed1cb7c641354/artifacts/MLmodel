@@ -1,0 +1,20 @@
+artifact_path: file:C:/Users/Admin/Python Techpaathshala/churn_prediction/mlruns/0/models/m-50895459655840e2ab8ed1cb7c641354/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.13.1
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.13.5
+mlflow_version: 3.8.1
+model_id: m-50895459655840e2ab8ed1cb7c641354
+model_size_bytes: 34081
+model_uuid: m-50895459655840e2ab8ed1cb7c641354
+prompts: null
+run_id: 3870f2eacf4b493ca3f16578f65db457
+utc_time_created: '2026-01-15 12:40:01.286483'
